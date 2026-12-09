@@ -1,0 +1,68 @@
+{
+  "raw_video": "C:\\Users\\Admin\\Desktop\\Ai\\2026\\ISAI\\demo-generator\\raw_demo.webm",
+  "scenes": [
+    {
+      "id": 1,
+      "name": "intro_login",
+      "text": "Meet MY CONNECT, OK BOZ's centralized multi-branch telecalling ERP and CRM. Let's sign in as Super Admin to inspect the organization-wide command center.",
+      "audio_file": "C:\\Users\\Admin\\Desktop\\Ai\\2026\\ISAI\\demo-generator\\audio\\scene_1.mp3",
+      "duration": 9.576,
+      "start_ms": 1,
+      "end_ms": 10081
+    },
+    {
+      "id": 2,
+      "name": "central_telephony_reports",
+      "text": "Every branch routes through one central telephony account with two shared virtual numbers. Super Admin monitors org-wide conversion funnels and branch performance in real time.",
+      "audio_file": "C:\\Users\\Admin\\Desktop\\Ai\\2026\\ISAI\\demo-generator\\audio\\scene_2.mp3",
+      "duration": 9.456,
+      "start_ms": 10081,
+      "end_ms": 20041
+    },
+    {
+      "id": 3,
+      "name": "branch_isolation_recording",
+      "text": "Switching to Coimbatore Branch Admin enforces strict data isolation. Only Coimbatore leads appear, and authorized admins can audit simulated call recordings and timelines.",
+      "audio_file": "C:\\Users\\Admin\\Desktop\\Ai\\2026\\ISAI\\demo-generator\\audio\\scene_3.mp3",
+      "duration": 9.912,
+      "start_ms": 20041,
+      "end_ms": 30455
+    },
+    {
+      "id": 4,
+      "name": "employee_outbound_call",
+      "text": "Now let's log in as Employee EXT-101. Agents see only their assigned leads, and clicking Call launches the floating Web-Phone simulator via our shared outbound number.",
+      "audio_file": "C:\\Users\\Admin\\Desktop\\Ai\\2026\\ISAI\\demo-generator\\audio\\scene_4.mp3",
+      "duration": 9.696,
+      "start_ms": 30455,
+      "end_ms": 40661
+    },
+    {
+      "id": 5,
+      "name": "post_call_disposition",
+      "text": "Ending the call triggers a mandatory post-call disposition modal. Agents log the outcome, update lead status, and schedule follow-ups in one atomic step.",
+      "audio_file": "C:\\Users\\Admin\\Desktop\\Ai\\2026\\ISAI\\demo-generator\\audio\\scene_5.mp3",
+      "duration": 8.784,
+      "start_ms": 40661,
+      "end_ms": 50190
+    },
+    {
+      "id": 6,
+      "name": "inbound_and_followups",
+      "text": "Incoming calls on the shared inbound number route directly to the agent's extension. Let's simulate an inbound call, complete disposition, and check our Follow-Ups queue.",
+      "audio_file": "C:\\Users\\Admin\\Desktop\\Ai\\2026\\ISAI\\demo-generator\\audio\\scene_6.mp3",
+      "duration": 8.784,
+      "start_ms": 50190,
+      "end_ms": 59481
+    },
+    {
+      "id": 7,
+      "name": "outro",
+      "text": "MY CONNECT delivers centralized telephony, strict RBAC security, and real-time analytics for multi-branch teams. Ready for production.",
+      "audio_file": "C:\\Users\\Admin\\Desktop\\Ai\\2026\\ISAI\\demo-generator\\audio\\scene_7.mp3",
+      "duration": 7.968,
+      "start_ms": 59481,
+      "end_ms": 67959
+    }
+  ]
+}
